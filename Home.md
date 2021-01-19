@@ -1,5 +1,9 @@
 ## Using Oculus Quest over VPN
 
+
+** Ok there is more to this than I thought. I will update with better instructions. 
+https://proprivacy.com/vpn/guides/share-vpn-connection
+
 ### Download and setup VPN client
 
 - https://techservices.illinois.edu/services/virtual-private-networking-vpn/download-and-set-up-the-vpn-client
